@@ -1,0 +1,286 @@
+.expedition-page {
+  padding-block: 54px 64px;
+}
+.expedition-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.95fr) minmax(255px, 0.85fr);
+  gap: clamp(22px, 3.4vw, 50px);
+  align-items: start;
+}
+.expedition-main {
+  min-width: 0;
+}
+.trail-heading-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.terra .trail-eyebrow {
+  font-size: 0.76rem;
+  letter-spacing: 0.07em;
+  color: #925016;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+.terra .expedition-main h1 {
+  margin: 15px 0 20px;
+  color: #183b31;
+  max-width: 770px;
+}
+.trail-summary {
+  padding: 15px 20px;
+  background: #e7f1f4;
+  border: 1px solid #d2dfe0;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+.trail-summary strong {
+  font-weight: 750;
+  font-size: 1.14rem;
+  color: #193d36;
+}
+.terra .trail-summary p {
+  margin-top: 3px;
+  color: #395954;
+  font-size: 0.93rem;
+}
+.trail-map-shell {
+  position: relative;
+  isolation: isolate;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #cfdbc6;
+}
+.trail-canvas {
+  width: 100%;
+  height: clamp(375px, 43vw, 540px);
+  background: #e0e6c6;
+  z-index: 0;
+}
+.terra .trail-canvas .leaflet-control-zoom,
+.trail-reset {
+  border: 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 9px #2d452737;
+  overflow: hidden;
+}
+.terra .trail-canvas .leaflet-control-zoom a {
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  background: #fffefa;
+  color: #224638;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+}
+.terra .leaflet-control-scale-line {
+  font-size: 10px;
+  color: #284035;
+}
+.terra .trail-reset {
+  position: absolute;
+  top: 94px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  background: #fffefa;
+  color: #254535;
+  z-index: 2;
+}
+.trail-checkpoint {
+  background: #234d3e;
+  color: white;
+  text-align: center;
+  font: 700 15px/29px system-ui;
+  border: 1.5px solid #fff7de;
+  border-radius: 11px 11px 11px 2px;
+  box-shadow: 0 2px 4px #27433155;
+}
+.trail-km {
+  background: #fffff4f5;
+  border-radius: 4px;
+  font: 650 11px/18px system-ui;
+  text-align: center;
+  color: #283d32;
+  box-shadow: 0 1px 4px #223c2438;
+}
+.trail-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 17px;
+  align-items: center;
+  padding-top: 9px;
+  font-size: 0.84rem;
+  color: #314b40;
+}
+.trail-legend > span,
+.trail-legend button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.legend-line {
+  height: 4px;
+  width: 19px;
+  background: #994810;
+  border-radius: 2px;
+}
+.trail-legend b {
+  border: 1px solid #345449;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  font-size: 11px;
+}
+.terra .trail-legend button {
+  color: #235b85;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 4px 0;
+  font-weight: 650;
+}
+.legend-position {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #2974bd;
+}
+.terra .trail-credit,
+.terra .trail-location-status {
+  font-size: 0.78rem;
+  margin-top: 4px;
+}
+.trail-credit a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.terra .track-download {
+  margin-top: 20px;
+}
+.trail-directory {
+  padding: 23px;
+  background: var(--tint);
+  border: 1px solid #e0e2d7;
+  border-radius: 14px;
+}
+.terra .trail-directory h2 {
+  font-size: 1.26rem;
+  margin-bottom: 14px;
+}
+.trail-options {
+  display: grid;
+  gap: 8px;
+}
+.trail-options button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  padding: 13px 12px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #e5e6de;
+}
+.trail-options button[aria-pressed="true"] {
+  background: #2e493f;
+  color: white;
+  border-color: #2e493f;
+}
+.trail-options button strong,
+.trail-options button small {
+  display: block;
+}
+.trail-options button small {
+  font-size: 0.74rem;
+  line-height: 1.5;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 500;
+  margin-top: 3px;
+}
+.trail-options button[aria-pressed="true"] small {
+  color: #d5e4d7;
+}
+.trail-option-length {
+  white-space: nowrap;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.trail-reading {
+  border-top: 1px solid #d9ded1;
+  margin-top: 22px;
+  padding-top: 18px;
+}
+.terra .trail-reading h3 {
+  font-size: 1rem;
+}
+.terra .trail-reading p {
+  font-size: 0.85rem;
+  margin-top: 9px;
+}
+.trail-picker {
+  display: none;
+}
+@media (max-width: 760px) {
+  .expedition-page {
+    padding-block: 27px 44px;
+  }
+  .expedition-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+  .trail-heading-line {
+    min-height: 29px;
+  }
+  .trail-picker {
+    display: block;
+    position: relative;
+    font-size: 0.79rem;
+    color: #294c3b;
+    font-weight: 650;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .trail-picker select {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    opacity: 0;
+  }
+  .trail-picker:focus-within {
+    outline: 2px solid #285649;
+    outline-offset: 3px;
+  }
+  .terra .expedition-main h1 {
+    font-size: clamp(1.95rem, 7.8vw, 2.6rem);
+    margin: 13px 0 18px;
+  }
+  .trail-summary {
+    padding: 13px 16px;
+  }
+  .trail-canvas {
+    height: clamp(310px, 94vw, 465px);
+  }
+  .trail-directory {
+    padding: 17px;
+  }
+  .trail-directory > h2,
+  .trail-options {
+    display: none;
+  }
+  .trail-reading {
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+  .terra .track-download {
+    display: flex;
+    width: 100%;
+  }
+}
