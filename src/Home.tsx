@@ -1,82 +1,6 @@
-import {
-  attributes,
-  missions,
-  Bar,
-  HeroCard,
-  Icon,
-  Intro,
-  Tag,
-  type Notice,
-} from "./UI";
+import { HeroCard, Icon, Tag, type Notice } from "./UI";
 import { storeLinks } from "./settings";
 
-function Progression() {
-  return (
-    <section className="band">
-      <div className="wrap">
-        <Intro
-          eyebrow="Sistema de habilidades y estadísticas"
-          title="Tu Cuerpo es Tu Personaje: Estadísticas Reales y Desbloqueos"
-        >
-          En TerraQuest los niveles no se compran ni son ficticios. Tu fuerza de
-          piernas, tu capacidad de VO2 max y tu preparación funcional son las
-          llaves para habilitar cumbres catalogadas como 'Jefes Finales'.
-        </Intro>
-        <div className="split wide-right">
-          <div className="inset attr">
-            <div className="flex flex-wrap items-center justify-between gap-1">
-              <h3>Atributos de Supervivencia</h3>
-              <Tag>Rango clase: Explorador</Tag>
-            </div>
-            {attributes.map(([a, b, n, d, ic, t]) => (
-              <div className="attr-row" key={a}>
-                <div className="flex justify-between gap-2">
-                  <b className="inline-flex items-center gap-2">
-                    <Icon name={ic} size={15} />
-                    {a} ({b})
-                  </b>
-                  <b>Nv. {n}/25</b>
-                </div>
-                <Bar value={Number(n) * 4} tone={t} />
-                <p>{d}</p>
-              </div>
-            ))}
-            <a className="field-link" href="/mecanicas">
-              <Icon name="shield" /> Requisito para Boss Final: Volcán Cotopaxi
-            </a>
-          </div>
-          <div className="stack">
-            <div className="inset">
-              <h3>♢　Armadura Física Previa: Side-Quests en Casa</h3>
-              <p>
-                Completa micro-rutinas funcionales de 15 minutos diseñadas para
-                ganar puntos de armadura articular.
-              </p>
-            </div>
-            {missions.map(([tag, s, title, d, xp, reward, ic]) => (
-              <a className="mission panel" href="/mecanicas#misiones" key={tag}>
-                <div className="ico">
-                  <Icon name={ic} />
-                </div>
-                <div>
-                  <small>
-                    {tag} · {s}
-                  </small>
-                  <h4>{title}</h4>
-                  <p>{d}</p>
-                </div>
-                <div className="mission-reward">
-                  <b>{xp}</b>
-                  {reward && <span>{reward}</span>}
-                </div>
-              </a>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
 function CommunitySection() {
   return (
     <section className="band">
@@ -241,7 +165,6 @@ export default function Home({ notice }: { notice: Notice }) {
           <HeroCard />
         </div>
       </section>
-      <Progression />
       <CommunitySection />
       <Download notice={notice} />
     </>

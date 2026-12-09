@@ -172,7 +172,7 @@ export default function Community({ notice }: { notice: Notice }) {
             title="Gremios Locales y Escuadrones"
           >
             Únete a una party organizada para compartir balizas de
-            geolocalización, sincronizar entrenamientos y desbloquear
+            geolocalización, organizar salidas y desbloquear
             bonificaciones colectivas.
           </Intro>
           <div className="cards3">
